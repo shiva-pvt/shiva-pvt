@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Shiva Systems Architecture & Open Source Engineering Banner">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070B14"/>
+      <stop offset="50%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="50%" stop-color="#818CF8"/>
+      <stop offset="100%" stop-color="#34D399"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1E293B" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="300" rx="16" fill="url(#bg)"/>
+  <rect width="1200" height="300" rx="16" fill="url(#grid)" opacity="0.55"/>
+  <circle cx="1050" cy="70" r="140" fill="#38BDF8" opacity="0.07"/>
+  <circle cx="160" cy="250" r="120" fill="#818CF8" opacity="0.07"/>
+  <rect x="48" y="46" width="1104" height="3" rx="1.5" fill="url(#accent)"/>
+  <text x="64" y="112" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial" font-size="14" font-weight="700" letter-spacing="3" fill="#38BDF8">PRINCIPAL SYSTEMS &amp; APPLIED AI ENGINEERING</text>
+  <text x="64" y="164" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial" font-size="44" font-weight="800" fill="#F8FAFC">Gnana Shiva (@shiva-pvt)</text>
+  <text x="64" y="206" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial" font-size="19" fill="#94A3B8">Resilient Civic Infrastructure · AI Security Gateways · Deterministic FinTech &amp; SRE Tooling</text>
+  <g transform="translate(64, 234)">
+    <rect x="0" y="0" width="175" height="32" rx="6" fill="#0F172A" stroke="#334155"/>
+    <text x="87" y="21" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" fill="#38BDF8">Python · TypeScript · Java</text>
+    <rect x="190" y="0" width="185" height="32" rx="6" fill="#0F172A" stroke="#334155"/>
+    <text x="282" y="21" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" fill="#34D399">Open-Source Community</text>
+    <rect x="390" y="0" width="195" height="32" rx="6" fill="#0F172A" stroke="#334155"/>
+    <text x="487" y="21" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" fill="#A78BFA">Zero-Downtime &amp; CI Gates</text>
+  </g>
+</svg>
