@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/banner.svg" alt="Gnana Shiva (@shiva-pvt) Engineering Banner" width="100%"/>
+  <img src="./assets/banner.svg" alt="Gnanashiva K P (@shiva-pvt) Engineering Banner" width="100%"/>
 </div>
 
 <p align="center">
