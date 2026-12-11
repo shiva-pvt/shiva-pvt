@@ -3,79 +3,66 @@
 </div>
 
 <p align="center">
-  <a href="https://github.com/shiva-pvt?tab=repositories"><img src="https://img.shields.io/badge/Engineering-Systems_%26_Applied_AI-0EA5E9?style=for-the-badge&logo=github" alt="Public Repositories"/></a>
-  <a href="#flagship-community-projects"><img src="https://img.shields.io/badge/Community_Impact-2_Flagship_OSS-10B981?style=for-the-badge&logo=opensourceinitiative&logoColor=white" alt="Community Impact"/></a>
-  <a href="#production-engineering-suite"><img src="https://img.shields.io/badge/Standards-CI%2FCD_%C2%B7_SARIF_%C2%B7_CycloneDX-8B5CF6?style=for-the-badge" alt="Engineering Standards"/></a>
+  <a href="https://github.com/shiva-pvt?tab=repositories"><img src="https://img.shields.io/badge/Systems_Portfolio-Applied_AI_%C2%B7_FinTech_%C2%B7_Civic-0EA5E9?style=for-the-badge&logo=github" alt="Portfolio"/></a>
+  <a href="#flagship-community-projects"><img src="https://img.shields.io/badge/Open_Source-WCAG_2.2_%C2%B7_SARIF_%C2%B7_OpenAPI_3.1-10B981?style=for-the-badge&logo=opensourceinitiative&logoColor=white" alt="Open Source"/></a>
+  <a href="mailto:gnanashiva07@gmail.com"><img src="https://img.shields.io/badge/Contact-gnanashiva07%40gmail.com-8B5CF6?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 </p>
 
-## Engineering Philosophy
-
-I design and ship **deterministic, verifiable, and community-first software systems** across **AI Security**, **Civic Resilience**, **Financial Integrity**, and **Site Reliability Engineering**. Every flagship repository is engineered with strict invariants, automated CI verification, open-source governance (`CONTRIBUTING`, `CODE_OF_CONDUCT`, `SECURITY`), and zero-ambiguity architecture documentation.
-
-```mermaid
-flowchart LR
-  A["Civic & Community Tech"] --> B["aegis-community-dispatch"]
-  A --> C["civicaccess-wcag-auditor"]
-  D["AI, Crypto & Supply-Chain"] --> E["sentinel-llm-firewall"]
-  D --> F["aether-sbom-guard"]
-  D --> M["vectorlite-semantic-index"]
-  D --> N["merkleproof-audit-log"]
-  G["Distributed Systems, FinTech & SRE"] --> H["ledgercore-idempotency"]
-  G --> I["veriflow-dag-orchestrator"]
-  G --> J["strata-zero-downtime-migrator"]
-  G --> K["chronos-slo-telemetry"]
-  G --> L["nexus-protocol-bench"]
-  G --> O["kestrel-circuit-breaker"]
-  G --> P["fluxgate-feature-flags"]
-  G --> Q["quorum-raft-consensus"]
-```
+<div align="center">
+  <img src="./assets/systems-matrix.svg" alt="Architectural Guarantees and Verified Invariants" width="100%"/>
+</div>
 
 ---
 
 ## Flagship Community Projects
 
-| Project | Mission & Community Impact | Stack & Standards | Repository |
+| Project | Problem & Real-World Impact | Architecture & Standards | Latest Release |
 | :--- | :--- | :--- | :--- |
-| **Aegis Community Dispatch** | Resilient emergency & mutual-aid dispatch platform with priority triage, Haversine responder routing, shelter capacity solver, and live dark-mode Command Center UI | Node.js ESM, REST API, OpenAPI 3.1, Interactive UI, `node:test`, CI | [`aegis-community-dispatch`](https://github.com/shiva-pvt/aegis-community-dispatch) |
-| **CivicAccess WCAG Auditor** | Automated **WCAG 2.2 AA** accessibility, relative luminance contrast, semantic landmark, and form-label auditor for NGOs, universities, and public portals | Python 3.11, Reusable GitHub Action, SARIF 2.1.0, HTML/JSON Reports | [`civicaccess-wcag-auditor`](https://github.com/shiva-pvt/civicaccess-wcag-auditor) |
+| [**Aegis Community Dispatch**](https://github.com/shiva-pvt/aegis-community-dispatch) | Zero-dependency emergency & mutual-aid coordination engine with SLA triage, Haversine geospatial responder routing, shelter capacity solver, and live tactical radar UI | Node.js ESM, REST + RFC-4180 CSV Export, OpenAPI 3.1, Dockerfile, ADR-0001, CI | [`v1.2.0`](https://github.com/shiva-pvt/aegis-community-dispatch/releases/tag/v1.2.0) |
+| [**CivicAccess WCAG Auditor**](https://github.com/shiva-pvt/civicaccess-wcag-auditor) | Automated **WCAG 2.2 AA** accessibility & sRGB contrast verification CLI + reusable GitHub Action for NGOs, universities, and municipal web portals | Python 3.11, SARIF 2.1.0, HTML/JSON/Table Reporters, Reusable Action, Dockerfile, ADR-0001 | [`v1.2.0`](https://github.com/shiva-pvt/civicaccess-wcag-auditor/releases/tag/v1.2.0) |
 
 ---
 
-## Production Engineering Suite
+## Production Systems & Security Suite
 
-| System | Domain | Core Capabilities | Repository |
+```mermaid
+flowchart LR
+  A["Civic & Accessibility"] --> B["aegis-community-dispatch"]
+  A --> C["civicaccess-wcag-auditor"]
+  D["AI, Crypto & Supply Chain"] --> E["sentinel-llm-firewall"]
+  D --> F["aether-sbom-guard"]
+  D --> G["merkleproof-audit-log"]
+  D --> H["vectorlite-semantic-index"]
+  I["Distributed Systems, FinTech & SRE"] --> J["ledgercore-idempotency"]
+  I --> K["veriflow-dag-orchestrator"]
+  I --> L["strata-zero-downtime-migrator"]
+  I --> M["chronos-slo-telemetry"]
+  I --> N["kestrel-circuit-breaker"]
+  I --> O["fluxgate-feature-flags"]
+  I --> P["nexus-protocol-bench"]
+  I --> Q["quorum-raft-consensus"]
+```
+
+| Domain | System | Core Engineering Guarantee | Repository |
 | :--- | :--- | :--- | :--- |
-| **Sentinel LLM Firewall** | AI Security | Prompt-injection scoring, Luhn/JWT/SSN PII redaction, token-bucket budget gateway & HTTP proxy | [`sentinel-llm-firewall`](https://github.com/shiva-pvt/sentinel-llm-firewall) |
-| **LedgerCore Idempotency** | FinTech Core | Double-entry invariant ledger (`debits == credits`), integer minor-unit math, Stripe-style idempotency state machine | [`ledgercore-idempotency`](https://github.com/shiva-pvt/ledgercore-idempotency) |
-| **VeriFlow DAG Orchestrator** | Distributed Workflows | Kahn's cycle detection, parallel topological layers, exponential backoff + jitter retries, JSON trace export | [`veriflow-dag-orchestrator`](https://github.com/shiva-pvt/veriflow-dag-orchestrator) |
-| **Strata Zero-Downtime Migrator** | Database Reliability | SQL DDL safety linter blocking destructive locks, missing `CONCURRENTLY` index guards & SARIF gate | [`strata-zero-downtime-migrator`](https://github.com/shiva-pvt/strata-zero-downtime-migrator) |
-| **Chronos SLO Telemetry** | SRE & Observability | Multi-window error-budget burn-rate alerting (`14.4x` / `6x` / `1x`), p50/p95/p99 latency, W3C `traceparent` | [`chronos-slo-telemetry`](https://github.com/shiva-pvt/chronos-slo-telemetry) |
-| **Aether SBOM Guard** | Supply-Chain Security | CycloneDX 1.5 SBOM emission, SPDX license policy gates, Damerau-Levenshtein typosquatting detection | [`aether-sbom-guard`](https://github.com/shiva-pvt/aether-sbom-guard) |
-| **Nexus Protocol Bench** | Performance Engineering | Java nanosecond JVM warmup microbenchmark harness + Python CI p99 regression gate | [`nexus-protocol-bench`](https://github.com/shiva-pvt/nexus-protocol-bench) |
-| **Kestrel Circuit Breaker** | Distributed Resilience | `CLOSED / OPEN / HALF_OPEN` fault isolation with cooldown recovery and fallback hooks | [`kestrel-circuit-breaker`](https://github.com/shiva-pvt/kestrel-circuit-breaker) |
-| **MerkleProof Audit Log** | Cryptography & Compliance | Domain-separated SHA-256 Merkle tree with $O(\log n)$ inclusion proofs & tamper detection | [`merkleproof-audit-log`](https://github.com/shiva-pvt/merkleproof-audit-log) |
-| **VectorLite Semantic Index** | Applied AI Retrieval | L2-normalized cosine vector search with pre-search metadata filters and JSON snapshots | [`vectorlite-semantic-index`](https://github.com/shiva-pvt/vectorlite-semantic-index) |
-| **FluxGate Feature Flags** | Progressive Delivery | SHA-256 consistent sticky bucketing, targeting rules & instant kill switches | [`fluxgate-feature-flags`](https://github.com/shiva-pvt/fluxgate-feature-flags) |
-| **Quorum Raft Consensus** | Distributed Consensus | Java Raft election safety, up-to-date log voting checks & majority quorum commit engine | [`quorum-raft-consensus`](https://github.com/shiva-pvt/quorum-raft-consensus) |
+| **AI Security** | **Sentinel LLM Firewall** | Prompt-injection risk scoring, Luhn-checked PII redaction & token-bucket budgets | [`sentinel-llm-firewall`](https://github.com/shiva-pvt/sentinel-llm-firewall) |
+| **Supply Chain** | **Aether SBOM Guard** | CycloneDX 1.5 SBOM emission, SPDX license gates & Damerau-Levenshtein typosquatting | [`aether-sbom-guard`](https://github.com/shiva-pvt/aether-sbom-guard) |
+| **Cryptography** | **MerkleProof Audit Log** | Domain-separated SHA-256 Merkle tree with $O(\log n)$ inclusion proofs & tamper detection | [`merkleproof-audit-log`](https://github.com/shiva-pvt/merkleproof-audit-log) |
+| **Applied AI** | **VectorLite Semantic Index** | L2-normalized cosine similarity search with pre-search metadata filtering | [`vectorlite-semantic-index`](https://github.com/shiva-pvt/vectorlite-semantic-index) |
+| **FinTech Core** | **LedgerCore Idempotency** | BigInt double-entry ledger (`debits == credits`) & SHA-256 idempotency conflict guards | [`ledgercore-idempotency`](https://github.com/shiva-pvt/ledgercore-idempotency) |
+| **Workflows** | **VeriFlow DAG Orchestrator** | Kahn's cycle detection, parallel topological layers & exponential-backoff retries | [`veriflow-dag-orchestrator`](https://github.com/shiva-pvt/veriflow-dag-orchestrator) |
+| **Databases** | **Strata Zero-Downtime Migrator** | SQL DDL safety linter blocking table locks, unsafe `NOT NULL` & destructive drops | [`strata-zero-downtime-migrator`](https://github.com/shiva-pvt/strata-zero-downtime-migrator) |
+| **SRE** | **Chronos SLO Telemetry** | Multi-window burn-rate alerting (`14.4x` / `6x` / `1x`), percentiles & W3C `traceparent` | [`chronos-slo-telemetry`](https://github.com/shiva-pvt/chronos-slo-telemetry) |
+| **Resilience** | **Kestrel Circuit Breaker** | `CLOSED / OPEN / HALF_OPEN` state machine with cooldown recovery & fallbacks | [`kestrel-circuit-breaker`](https://github.com/shiva-pvt/kestrel-circuit-breaker) |
+| **Delivery** | **FluxGate Feature Flags** | SHA-256 sticky rollout bucketing (`0.01%` granularity), rule engine & kill switches | [`fluxgate-feature-flags`](https://github.com/shiva-pvt/fluxgate-feature-flags) |
+| **Performance** | **Nexus Protocol Bench** | Java JIT-warmed nanosecond microbenchmarks + Python CI `p99` regression gate | [`nexus-protocol-bench`](https://github.com/shiva-pvt/nexus-protocol-bench) |
+| **Consensus** | **Quorum Raft Consensus** | Java Raft leader election safety, up-to-date log voting & quorum commit verification | [`quorum-raft-consensus`](https://github.com/shiva-pvt/quorum-raft-consensus) |
 
 ---
 
-## Technical Capabilities
+## Core Engineering Stack & Standards
 
-- **Languages:** Python, TypeScript / JavaScript (Node.js), Java, SQL, HTML5 / CSS3
-- **Reliability & Security:** Idempotency state machines, double-entry invariants, WCAG 2.2 AA, CycloneDX SBOMs, SARIF 2.1.0, W3C Trace Context, Multi-Window SLO Burn Rates
-- **Automation & Governance:** GitHub Actions CI/CD, Reusable Actions, OpenAPI 3.1, Architecture Decision Records (ADRs), `SECURITY.md`, `CONTRIBUTING.md`, `CODEOWNERS`
-
----
-
-## Collaboration & Contact
-
-All flagship and infrastructure repositories welcome external contributors via documented Pull Request templates, `good first issue` specs, and automated CI verification.
-
-- **Contact & Collaboration Inquiries:** [`gnanashiva07@gmail.com`](mailto:gnanashiva07@gmail.com)
-- **GitHub:** [`@shiva-pvt`](https://github.com/shiva-pvt)
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=shiva-pvt&show_icons=true&theme=tokyonight&hide_border=true" alt="shiva-pvt GitHub Stats" height="165"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shiva-pvt&layout=compact&theme=tokyonight&hide_border=true" alt="shiva-pvt Top Languages" height="165"/>
-</p>
+- **Languages & Runtimes:** Python 3.11+, TypeScript / JavaScript (Node.js ESM), Java 21+, SQL, HTML5 / CSS3
+- **Production Standards:** OpenAPI 3.1, SARIF 2.1.0, CycloneDX 1.5, WCAG 2.2 AA, W3C Trace Context, RFC-4180, ADRs, Docker, GitHub Actions CI/CD
+- **Open-Source Governance:** Every flagship ships with `CONTRIBUTING.md`, `CODE_OF_CONDUCT.md`, `SECURITY.md`, `CODEOWNERS`, and automated PR/Issue templates.
+- **Contact:** [`gnanashiva07@gmail.com`](mailto:gnanashiva07@gmail.com) · [`@shiva-pvt`](https://github.com/shiva-pvt)

@@ -1,33 +1,47 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Shiva Systems Architecture & Open Source Engineering Banner">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="Gnanashiva K P (@shiva-pvt) Principal Systems & Applied AI Banner">
   <defs>
     <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#070B14"/>
-      <stop offset="50%" stop-color="#0F172A"/>
-      <stop offset="100%" stop-color="#111827"/>
+      <stop offset="0%" stop-color="#030712"/>
+      <stop offset="55%" stop-color="#0B1120"/>
+      <stop offset="100%" stop-color="#0F172A"/>
     </linearGradient>
-    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+    <linearGradient id="rail" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#38BDF8"/>
       <stop offset="50%" stop-color="#818CF8"/>
-      <stop offset="100%" stop-color="#34D399"/>
+      <stop offset="100%" stop-color="#10B981"/>
     </linearGradient>
-    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
-      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1E293B" stroke-width="1"/>
+    <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#1E293B"/>
     </pattern>
   </defs>
-  <rect width="1200" height="300" rx="16" fill="url(#bg)"/>
-  <rect width="1200" height="300" rx="16" fill="url(#grid)" opacity="0.55"/>
-  <circle cx="1050" cy="70" r="140" fill="#38BDF8" opacity="0.07"/>
-  <circle cx="160" cy="250" r="120" fill="#818CF8" opacity="0.07"/>
-  <rect x="48" y="46" width="1104" height="3" rx="1.5" fill="url(#accent)"/>
-  <text x="64" y="112" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial" font-size="14" font-weight="700" letter-spacing="3" fill="#38BDF8">PRINCIPAL SYSTEMS &amp; APPLIED AI ENGINEERING</text>
-  <text x="64" y="164" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial" font-size="44" font-weight="800" fill="#F8FAFC">Gnanashiva K P (@shiva-pvt)</text>
-  <text x="64" y="206" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial" font-size="19" fill="#94A3B8">Resilient Civic Infrastructure · AI Security Gateways · Deterministic FinTech &amp; SRE Tooling</text>
-  <g transform="translate(64, 234)">
-    <rect x="0" y="0" width="175" height="32" rx="6" fill="#0F172A" stroke="#334155"/>
-    <text x="87" y="21" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" fill="#38BDF8">Python · TypeScript · Java</text>
-    <rect x="190" y="0" width="185" height="32" rx="6" fill="#0F172A" stroke="#334155"/>
-    <text x="282" y="21" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" fill="#34D399">Open-Source Community</text>
-    <rect x="390" y="0" width="195" height="32" rx="6" fill="#0F172A" stroke="#334155"/>
-    <text x="487" y="21" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" fill="#A78BFA">Zero-Downtime &amp; CI Gates</text>
+  <rect width="1200" height="320" rx="16" fill="url(#bg)"/>
+  <rect width="1200" height="320" rx="16" fill="url(#dots)"/>
+  <rect x="44" y="38" width="1112" height="3" rx="1.5" fill="url(#rail)"/>
+  <circle cx="1055" cy="145" r="115" fill="none" stroke="#1E293B" stroke-width="1.5"/>
+  <circle cx="1055" cy="145" r="78" fill="none" stroke="#0EA5E9" stroke-opacity="0.35" stroke-width="1.5" stroke-dasharray="6 6"/>
+  <circle cx="1055" cy="145" r="38" fill="#0EA5E9" fill-opacity="0.1" stroke="#38BDF8" stroke-width="1.5"/>
+  <circle cx="1055" cy="145" r="6" fill="#34D399"/>
+  <circle cx="1110" cy="100" r="4" fill="#38BDF8"/>
+  <circle cx="998" cy="188" r="4" fill="#A78BFA"/>
+  <line x1="1055" y1="145" x2="1110" y2="100" stroke="#38BDF8" stroke-opacity="0.55" stroke-width="1.5"/>
+  <line x1="1055" y1="145" x2="998" y2="188" stroke="#A78BFA" stroke-opacity="0.55" stroke-width="1.5"/>
+
+  <rect x="64" y="68" width="335" height="26" rx="13" fill="#0F172A" stroke="#1E293B"/>
+  <circle cx="80" cy="81" r="4.5" fill="#10B981"/>
+  <text x="94" y="85" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700" letter-spacing="1.4" fill="#94A3B8">SYSTEMS · APPLIED AI · CIVIC INFRA</text>
+
+  <text x="64" y="148" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="46" font-weight="800" fill="#F8FAFC">Gnanashiva K P</text>
+  <text x="64" y="182" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16" fill="#38BDF8">@shiva-pvt  ·  Deterministic &amp; Verifiable Engineering</text>
+  <text x="64" y="216" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="16.5" fill="#94A3B8">Architecting zero-dependency FinTech ledgers, LLM security firewalls, civic dispatch engines &amp; CI gates.</text>
+
+  <g transform="translate(64, 244)">
+    <rect x="0" y="0" width="165" height="34" rx="8" fill="#0F172A" stroke="#334155"/>
+    <text x="82.5" y="21.5" text-anchor="middle" font-family="ui-monospace, monospace" font-size="12.5" fill="#E2E8F0">Python · Node · Java</text>
+    <rect x="179" y="0" width="188" height="34" rx="8" fill="#0F172A" stroke="#334155"/>
+    <text x="273" y="21.5" text-anchor="middle" font-family="ui-monospace, monospace" font-size="12.5" fill="#34D399">WCAG 2.2 · SARIF 2.1.0</text>
+    <rect x="381" y="0" width="196" height="34" rx="8" fill="#0F172A" stroke="#334155"/>
+    <text x="479" y="21.5" text-anchor="middle" font-family="ui-monospace, monospace" font-size="12.5" fill="#A78BFA">CycloneDX · Raft · SRE</text>
+    <rect x="591" y="0" width="186" height="34" rx="8" fill="#0F172A" stroke="#334155"/>
+    <text x="684" y="21.5" text-anchor="middle" font-family="ui-monospace, monospace" font-size="12.5" fill="#38BDF8">100% CI Test Verified</text>
   </g>
 </svg>

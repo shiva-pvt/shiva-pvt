@@ -11,11 +11,12 @@ class TestProfileRepository(unittest.TestCase):
         self.readme = (self.root / "README.md").read_text(encoding="utf-8")
 
     def test_banner_svg_exists_and_valid(self) -> None:
-        banner = self.root / "assets" / "banner.svg"
-        self.assertTrue(banner.exists(), "assets/banner.svg must exist")
-        content = banner.read_text(encoding="utf-8")
-        self.assertIn("<svg", content)
-        self.assertIn("@shiva-pvt", content)
+        for svg_name, marker in [("banner.svg", "@shiva-pvt"), ("systems-matrix.svg", "INVARIANTS")]:
+            svg_path = self.root / "assets" / svg_name
+            self.assertTrue(svg_path.exists(), f"assets/{svg_name} must exist")
+            content = svg_path.read_text(encoding="utf-8")
+            self.assertIn("<svg", content)
+            self.assertIn(marker, content)
 
     def test_all_featured_repos_linked(self) -> None:
         expected = [
