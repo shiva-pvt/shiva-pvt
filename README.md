@@ -3,7 +3,7 @@
 </div>
 
 <p align="center">
-  <a href="https://github.com/shiva-pvt?tab=repositories"><img src="https://img.shields.io/badge/Repositories-21%2B_Public-0EA5E9?style=for-the-badge&logo=github" alt="Public Repositories"/></a>
+  <a href="https://github.com/shiva-pvt?tab=repositories"><img src="https://img.shields.io/badge/Engineering-Systems_%26_Applied_AI-0EA5E9?style=for-the-badge&logo=github" alt="Public Repositories"/></a>
   <a href="#flagship-community-projects"><img src="https://img.shields.io/badge/Community_Impact-2_Flagship_OSS-10B981?style=for-the-badge&logo=opensourceinitiative&logoColor=white" alt="Community Impact"/></a>
   <a href="#production-engineering-suite"><img src="https://img.shields.io/badge/Standards-CI%2FCD_%C2%B7_SARIF_%C2%B7_CycloneDX-8B5CF6?style=for-the-badge" alt="Engineering Standards"/></a>
 </p>
